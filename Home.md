@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="logo.svg" width="360px" height="123px" alt="furl">
+  <img src="https://raw.githubusercontent.com/gruns/furl/refs/heads/master/logo.svg" width="360px" height="123px" alt="furl">
 </h1>
 
 <p align="center">
